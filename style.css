@@ -1,0 +1,668 @@
+/* style.css */
+/* সব এলিমেন্টের জন্য ডিফল্ট মার্জিন এবং প্যাডিং রিসেট করা হলো */
+* {
+    margin: 0; /* বাইরের ফাঁকা জায়গা শূন্য করা হলো */
+    padding: 0; /* ভেতরের ফাঁকা জায়গা শূন্য করা হলো */
+    box-sizing: border-box; /* বর্ডার ও প্যাডিংকে মূল প্রস্থের ভেতরে হিসাব করার জন্য */
+}
+
+/* স্মুথ স্ক্রলিং চালু করা হলো */
+html {
+    scroll-behavior: smooth; /* ফুটার লিংকে ক্লিক করলে ধীরে ধীরে স্ক্রল করে যাবে */
+}
+
+/* পুরো বডির বেসিক স্টাইল */
+body {
+    font-family: 'Inter', 'Hind Siliguri', sans-serif; /* প্রথমে ইংরেজি (Inter) এবং পরে বাংলা (Hind Siliguri) ফন্ট সেট করা হলো */
+    background-color: #f4f7f6; /* ওয়েবসাইটের ব্যাকগ্রাউন্ড হালকা ধূসর-সবুজ করা হলো */
+    color: #1e293b; /* টেক্সটের রঙ গাঢ় স্লেট-কালো করা হলো */
+    line-height: 1.6; /* লাইনের মধ্যবর্তী দূরত্ব নির্ধারণ করা হলো */
+}
+
+/* নেভিগেশন বার বা হেডার স্টাইল */
+.navbar {
+    background-color: #0f172a; /* হেডারের ব্যাকগ্রাউন্ড গাঢ় নেভি ব্লু করা হলো */
+    color: #ffffff; /* হেডারের লেখার রঙ সাদা করা হলো */
+    padding: 15px 5%; /* উপরে-নিচে ১৫px এবং ডানে-বামে ৫% ফাঁকা জায়গা */
+    display: flex; /* ভেতরের উপাদানগুলো পাশাপাশি সাজানোর জন্য ফ্লেক্সবক্স */
+    justify-content: space-between; /* লোগো বামে এবং বাটনগুলো ডানে নেওয়ার জন্য */
+    align-items: center; /* সব উপাদান উল্লম্বভাবে মাঝখানে রাখার জন্য */
+    flex-wrap: wrap; /* ছোট স্ক্রিনে নিচে নেমে আসার সুবিধা */
+    gap: 15px; /* উপাদানগুলোর মাঝখানে ১৫px দূরত্ব */
+    position: sticky; /* স্ক্রল করলেও হেডার উপরে আটকে থাকবে */
+    top: 0; /* একেবারে উপরের দিকে আটকে থাকবে */
+    z-index: 100; /* অন্য এলিমেন্টের উপরে দেখানোর জন্য */
+}
+
+/* লোগো টেক্সট স্টাইল */
+.logo {
+    font-size: 26px; /* লোগোর ফন্ট সাইজ বড় করা হলো */
+    font-weight: 700; /* ফন্ট বোল্ড (মোটা) করা হলো */
+    color: #ffffff; /* লোগোর প্রথম অংশ সাদা */
+}
+
+/* লোগোর দ্বিতীয় অংশের রঙ */
+.logo span {
+    color: #14b8a6; /* লোগোর দ্বিতীয় অংশ টিল/সবুজ */
+}
+
+/* হেডারের ডানপাশের কন্ট্রোলস */
+.nav-controls {
+    display: flex; /* সার্চ বার ও বাটনগুলো পাশাপাশি রাখার জন্য */
+    align-items: center; /* উল্লম্বভাবে মাঝখানে রাখা হলো */
+    gap: 10px; /* প্রতিটির মাঝে ১০px গ্যাপ */
+    flex-wrap: wrap; /* মোবাইলে ভেঙে সুন্দরভাবে বসার জন্য */
+}
+
+/* সার্চ ইনপুট বক্স */
+#searchInput {
+    padding: 8px 14px; /* ভেতরের ফাঁকা জায়গা */
+    border-radius: 6px; /* কোণাগুলো কিছুটা গোল করা হলো */
+    border: none; /* ডিফল্ট বর্ডার বাদ দেওয়া হলো */
+    outline: none; /* ক্লিক করলে নীল বর্ডার বাদ দেওয়া হলো */
+    font-family: inherit; /* বডির ফন্ট ব্যবহার করবে */
+    width: 220px; /* সার্চ বারের প্রস্থ */
+}
+
+/* পাশাপাশি দুটি ভাষা বাটনের কন্টেইনার স্টাইল */
+.lang-switch {
+    display: flex; /* বাটন দুটি পাশাপাশি রাখার জন্য ফ্লেক্সবক্স */
+    border: 1px solid #475569; /* পুরো কন্টেইনারের চারপাশে হালকা বর্ডার */
+    border-radius: 6px; /* কোণাগুলো গোল করা হলো */
+    overflow: hidden; /* ভেতরের বাটনের কোণা বর্ডারের বাইরে না যাওয়ার জন্য */
+}
+
+/* প্রতিটি ভাষা বাটনের সাধারণ স্টাইল */
+.lang-btn {
+    background-color: #334155; /* নিষ্ক্রিয় অবস্থায় গাঢ় ধূসর ব্যাকগ্রাউন্ড */
+    color: #cbd5e1; /* নিষ্ক্রিয় অবস্থায় হালকা সাদা লেখা */
+    border: none; /* ভেতরের বাড়তি বর্ডার বাদ দেওয়া হলো */
+    padding: 8px 14px; /* বাটনের ভেতরের ফাঁকা জায়গা */
+    cursor: pointer; /* মাউস নিলে হাতের চিহ্ন দেখাবে */
+    font-family: inherit; /* একই ফন্ট ব্যবহার করবে */
+    font-weight: 600; /* কিছুটা মোটা লেখা */
+    transition: background-color 0.2s, color 0.2s; /* রঙ পরিবর্তনের স্মুথ অ্যানিমেশন */
+}
+
+/* ভাষা বাটনের ওপর মাউস নিলে যা হবে */
+.lang-btn:hover {
+    background-color: #475569; /* ব্যাকগ্রাউন্ড কিছুটা হালকা হবে */
+    color: #ffffff; /* লেখা উজ্জ্বল সাদা হবে */
+}
+
+/* যে ভাষাটি বর্তমানে সক্রিয় (active) থাকবে তার স্টাইল */
+.lang-btn.active {
+    background-color: #0f766e; /* সক্রিয় বাটনের ব্যাকগ্রাউন্ড গাঢ় টিল হবে */
+    color: #ffffff; /* সক্রিয় বাটনের লেখা সাদা হবে */
+}
+
+/* কার্ট বাটন */
+.cart-btn {
+    background-color: #f97316; /* কমলা রঙের ব্যাকগ্রাউন্ড */
+    color: #ffffff; /* সাদা লেখা */
+    border: none; /* কোনো বর্ডার নেই */
+    padding: 8px 16px; /* ভেতরের জায়গা */
+    border-radius: 6px; /* গোল কোণা */
+    cursor: pointer; /* পয়েন্টার কার্সার */
+    font-family: inherit; /* একই ফন্ট */
+    font-weight: 600; /* মোটা লেখা */
+}
+
+/* হিরো ব্যানার সেকশন */
+.hero {
+    background: linear-gradient(135deg, #0f766e, #0f172a); /* টিল থেকে গাঢ় নীলের গ্রেডিয়েন্ট ব্যাকগ্রাউন্ড */
+    color: #ffffff; /* সাদা লেখা */
+    text-align: center; /* সব লেখা মাঝখানে থাকবে */
+    padding: 20px 10px; /* উপরে-নিচে 2০px এবং পাশে 1০px জায়গা */
+}
+
+/* হিরো সেকশনের শিরোনাম */
+.hero h1 {
+    font-size: 36px; /* বড় শিরোনাম ফন্ট */
+    margin-bottom: 12px; /* নিচে ১২px ফাঁকা জায়গা */
+}
+
+/* ক্যাটাগরি বাটনগুলোর কন্টেইনার */
+.categories {
+    display: flex; /* বাটনগুলো পাশাপাশি সাজানোর জন্য */
+    justify-content: center; /* মাঝখানে রাখার জন্য */
+    gap: 12px; /* বাটনগুলোর মাঝখানে ১২px গ্যাপ */
+    padding: 20px; /* চারপাশে ২০px জায়গা */
+    flex-wrap: wrap; /* ছোট স্ক্রিনে নিচে নামবে */
+}
+
+/* প্রতিটি ক্যাটাগরি বাটন */
+.cat-btn {
+    background-color: #ffffff; /* সাদা ব্যাকগ্রাউন্ড */
+    border: 1px solid #cbd5e1; /* হালকা ধূসর বর্ডার */
+    padding: 8px 20px; /* ভেতরের ফাঁকা জায়গা */
+    border-radius: 20px; /* ক্যাপসুলের মতো গোল আকৃতি */
+    cursor: pointer; /* মাউস পয়েন্টার */
+    font-family: inherit; /* বডির ফন্ট */
+    font-weight: 500; /* মাঝারি মোটা লেখা */
+    transition: 0.3s; /* রঙ পরিবর্তনের স্মুথ অ্যানিমেশন */
+}
+
+/* সক্রিয় বা মাউস রাখা ক্যাটাগরি বাটন */
+.cat-btn.active, .cat-btn:hover {
+    background-color: #0f766e; /* গাঢ় টিল ব্যাকগ্রাউন্ড */
+    color: #ffffff; /* সাদা লেখা */
+    border-color: #0f766e; /* বর্ডারের রঙও টিল */
+}
+
+/* মূল পণ্যের কন্টেইনার */
+.container {
+    max-width: 1200px; /* সর্বোচ্চ প্রস্থ ১২০০px */
+    margin: 0 auto 60px; /* মাঝখানে রাখার জন্য auto এবং নিচে ৬০px জায়গা */
+    padding: 0 20px; /* ডানে ও বামে ২০px জায়গা */
+}
+
+/* পণ্যের গ্রিড লেআউট */
+.product-grid {
+    display: grid; /* গ্রিড লেআউট চালু করা হলো */
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* স্ক্রিনের আকার অনুযায়ী স্বয়ংক্রিয়ভাবে কলাম তৈরি হবে */
+    gap: 24px; /* কার্ডগুলোর মাঝখানে ২৪px ফাঁকা জায়গা */
+}
+
+/* প্রতিটি পণ্যের কার্ড */
+.product-card {
+    background-color: #ffffff; /* সাদা ব্যাকগ্রাউন্ড */
+    border-radius: 12px; /* কোণাগুলো গোল করা হলো */
+    padding: 18px; /* কার্ডের ভেতরে ১৮px জায়গা */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06); /* হালকা ছায়া বা শ্যাডো */
+    display: flex; /* ভেতরের উপাদান সাজাতে ফ্লেক্সবক্স */
+    flex-direction: column; /* উপর থেকে নিচে সাজানো হবে */
+    justify-content: space-between; /* বাটন সবসময় কার্ডের নিচে সমান লাইনে থাকবে */
+    transition: transform 0.2s; /* হোভার অ্যানিমেশন */
+}
+
+/* কার্ডের ওপর মাউস নিলে একটু উপরে উঠবে */
+.product-card:hover {
+    transform: translateY(-5px); /* ৫px উপরে উঠবে */
+}
+
+/* পণ্যের ছবির কন্টেইনার (নিজস্ব ইমেজের জন্য) */
+.product-img {
+    height: 160px; /* ছবির বক্সের উচ্চতা */
+    background-color: #e2e8f0; /* ছবি লোড না হলে হালকা ধূসর ব্যাকগ্রাউন্ড */
+    border-radius: 8px; /* কোণাগুলো গোল করা হলো */
+    overflow: hidden; /* বক্সের বাইরে ছবি বের হওয়া আটকাবে */
+    margin-bottom: 14px; /* নিচে ১৪px ফাঁকা জায়গা */
+}
+
+/* কন্টেইনারের ভেতরের আসল <img> ট্যাগের স্টাইল */
+.product-img img {
+    width: 100%; /* বক্সের পুরো প্রস্থ জুড়ে ছবি থাকবে */
+    height: 100%; /* বক্সের পুরো উচ্চতা জুড়ে ছবি থাকবে */
+    object-fit: cover; /* অনুপাত ঠিক রেখে সুন্দরভাবে ফিট করবে */
+    display: block; /* নিচের বাড়তি ফাঁকা জায়গা দূর করবে */
+}
+
+/* পণ্যের নামের স্টাইল (ক্লিক করলে বিস্তারিত মডাল খুলবে) */
+.product-title {
+    font-size: 18px; /* ফন্ট সাইজ */
+    font-weight: 600; /* মোটা লেখা */
+    margin-bottom: 6px; /* নিচে ৬px জায়গা */
+    cursor: pointer; /* ক্লিকযোগ্য বোঝাতে হাতের চিহ্ন */
+    transition: color 0.2s; /* রঙ পরিবর্তনের অ্যানিমেশন */
+}
+
+/* পণ্যের নামের ওপর মাউস নিলে */
+.product-title:hover {
+    color: #0f766e; /* গাঢ় টিল রঙ */
+    text-decoration: underline; /* আন্ডারলাইন */
+}
+
+/* পণ্যের দামের স্টাইল */
+.product-price {
+    font-size: 17px; /* ফন্ট সাইজ */
+    font-weight: 700; /* বেশি মোটা লেখা */
+    color: #0f766e; /* গাঢ় টিল রঙ */
+    margin-bottom: 14px; /* নিচে ১৪px জায়গা */
+}
+
+/* কার্ড ও মডালের বাটন গ্রুপ (এক লাইনে পাশাপাশি) */
+.card-actions,
+.modal-actions {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+/* Buy Now বাটন */
+.buy-now-btn {
+    flex: 1; /* সমান প্রস্থে এক লাইনে থাকবে */
+    background-color: #f97316; /* কমলা রঙের ব্যাকগ্রাউন্ড */
+    color: #ffffff; /* সাদা লেখা */
+    border: none; /* বর্ডার নেই */
+    padding: 10px 8px; /* ভেতরের জায়গা */
+    border-radius: 6px; /* গোল কোণা */
+    cursor: pointer; /* মাউস পয়েন্টার */
+    font-family: inherit; /* বডির ফন্ট */
+    font-weight: 600; /* মোটা লেখা */
+    font-size: 14px; /* এক লাইনে সুন্দরভাবে ফিট করার জন্য */
+    white-space: nowrap; /* লেখা ভেঙে ২ লাইন হবে না */
+    transition: background 0.2s; /* স্মুথ রঙ পরিবর্তন */
+}
+
+.buy-now-btn:hover {
+    background-color: #ea580c; /* গাঢ় কমলা রঙ */
+}
+
+/* কার্টে যোগ করার বাটন */
+.add-btn {
+    flex: 1; /* সমান প্রস্থে এক লাইনে থাকবে */
+    background-color: #0f172a; /* গাঢ় নীল ব্যাকগ্রাউন্ড */
+    color: #ffffff; /* সাদা লেখা */
+    border: none; /* বর্ডার নেই */
+    padding: 10px 8px; /* ভেতরের জায়গা */
+    border-radius: 6px; /* গোল কোণা */
+    cursor: pointer; /* মাউস পয়েন্টার */
+    font-family: inherit; /* বডির ফন্ট */
+    font-weight: 600; /* মোটা লেখা */
+    font-size: 14px; /* এক লাইনে সুন্দরভাবে ফিট করার জন্য */
+    white-space: nowrap; /* লেখা ভেঙে ২ লাইন হবে না */
+    transition: background 0.2s; /* স্মুথ রঙ পরিবর্তন */
+}
+
+/* কার্টে যোগ করার বাটনে মাউস নিলে */
+.add-btn:hover {
+    background-color: #0f766e; /* গাঢ় টিল রঙ হয়ে যাবে */
+}
+
+/* ফুটার সেকশনের স্টাইল */
+.site-footer {
+    background-color: #0b1120; /* গাঢ় ডার্ক নেভি ব্যাকগ্রাউন্ড */
+    color: #94a3b8; /* হালকা ধূসর-সাদা সাধারণ লেখার রঙ */
+    padding: 60px 5% 25px; /* উপরে ৬০px, পাশে ৫%, নিচে ২৫px ফাঁকা জায়গা */
+    font-size: 15px; /* ফন্ট সাইজ */
+}
+
+/* ফুটারের ৪-কলামের গ্রিড কন্টেইনার */
+.footer-container {
+    max-width: 1200px; /* সর্বোচ্চ প্রস্থ ১২০০px */
+    margin: 0 auto; /* মাঝখানে রাখা হলো */
+    display: grid; /* গ্রিড লেআউট চালু করা হলো */
+    grid-template-columns: repeat(4, 1fr); /* বড় স্ক্রিনে ৪টি সমান কলাম */
+    gap: 40px; /* কলামগুলোর মাঝখানে ৪০px দূরত্ব */
+    padding-bottom: 45px; /* নিচের বর্ডারের আগে ৪৫px জায়গা */
+}
+
+/* ফুটারের ব্র্যান্ড লোগো লাইন */
+.footer-logo {
+    display: flex; /* আইকন ও নাম পাশাপাশি রাখা হলো */
+    align-items: center; /* উল্লম্বভাবে মাঝখানে */
+    gap: 10px; /* আইকন ও নামের মাঝে ১০px জায়গা */
+    margin-bottom: 16px; /* নিচে ১৬px জায়গা */
+}
+
+/* লোগোর টিল রঙের স্কয়ার স্টোর আইকন */
+.store-icon {
+    background-color: #0d9488; /* টিল রঙের ব্যাকগ্রাউন্ড */
+    color: #ffffff; /* সাদা আইকন */
+    width: 38px; /* প্রস্থ */
+    height: 38px; /* উচ্চতা */
+    border-radius: 8px; /* গোল কোণা */
+    display: inline-flex; /* আইকন মাঝখানে রাখার জন্য */
+    align-items: center; /* উল্লম্বভাবে মাঝখানে */
+    justify-content: center; /* আনুভূমিকভাবে মাঝখানে */
+    font-size: 18px; /* আইকনের আকার */
+}
+
+/* ফুটারের ব্র্যান্ডের নাম */
+.brand-text {
+    font-size: 22px; /* বড় ফন্ট সাইজ */
+    font-weight: 700; /* মোটা লেখা */
+    color: #ffffff; /* প্রথম শব্দ সাদা */
+}
+
+/* ফুটারের ব্র্যান্ড নামের দ্বিতীয় শব্দ */
+.brand-text span {
+    color: #2dd4bf; /* দ্বিতীয় শব্দ উজ্জ্বল টিল রঙ */
+}
+
+/* প্রতিটি কলামের শিরোনাম */
+.footer-col h3 {
+    color: #ffffff; /* শিরোনামের রঙ সাদা */
+    font-size: 17px; /* ফন্ট সাইজ */
+    font-weight: 700; /* মোটা লেখা */
+    margin-bottom: 18px; /* নিচে ১৮px ফাঁকা জায়গা */
+}
+
+/* ফুটারের তালিকা (লিস্ট স্টাইল বাদ দেওয়া) */
+.footer-links, .footer-contact {
+    list-style: none; /* বুলেট পয়েন্ট বাদ দেওয়া হলো */
+}
+
+/* তালিকার প্রতিটি আইটেম */
+.footer-links li, .footer-contact li {
+    margin-bottom: 12px; /* প্রতিটি লাইনের নিচে ১২px জায়গা */
+}
+
+/* ফুটারের লিংকের স্টাইল */
+.footer-links a {
+    color: #cbd5e1; /* হালকা সাদা রঙ */
+    text-decoration: none; /* নিচের আন্ডারলাইন বাদ দেওয়া হলো */
+    transition: color 0.2s; /* স্মুথ রঙ পরিবর্তন */
+}
+
+/* ফুটার লিংকে মাউস নিলে রঙ টিল হবে */
+.footer-links a:hover {
+    color: #2dd4bf; /* উজ্জ্বল টিল রঙ */
+}
+
+/* যোগাযোগের তালিকার আইকন ও টেক্সট সাজানো */
+.footer-contact li {
+    display: flex; /* আইকন ও লেখা পাশাপাশি রাখা */
+    align-items: center; /* উল্লম্বভাবে মাঝখানে */
+    gap: 12px; /* আইকন ও লেখার মাঝখানে ১২px গ্যাপ */
+    color: #cbd5e1; /* হালকা সাদা লেখা */
+}
+
+/* যোগাযোগের আইকনগুলোর রঙ */
+.footer-contact i {
+    color: #2dd4bf; /* টিল রঙের আইকন */
+    width: 16px; /* সব আইকনের সমান প্রস্থ */
+    text-align: center; /* আইকন মাঝখানে রাখা */
+}
+
+/* ফুটারের একদম নিচের কপিরাইট অংশ */
+.footer-bottom {
+    max-width: 1200px; /* সর্বোচ্চ প্রস্থ ১২০০px */
+    margin: 0 auto; /* মাঝখানে রাখা */
+    border-top: 1px solid #1e293b; /* উপরের হালকা বিভাজক রেখা */
+    padding-top: 22px; /* রেখার নিচে ২২px ফাঁকা জায়গা */
+    text-align: center; /* লেখা মাঝখানে রাখা */
+    font-size: 14px; /* ছোট ফন্ট সাইজ */
+    color: #64748b; /* হালকা ধূসর রঙ */
+}
+
+/* ট্যাবলেট স্ক্রিনের জন্য ফুটার রেসপন্সিভ */
+@media (max-width: 900px) {
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr); /* ট্যাবলেটে ২টি কলাম */
+    }
+}
+
+/* মোবাইল স্ক্রিনের জন্য ফুটার রেসপন্সিভ */
+@media (max-width: 550px) {
+    .footer-container {
+        grid-template-columns: 1fr; /* মোবাইলে ১টি কলাম */
+    }
+}
+
+/* শপিং কার্ট ড্রয়ার */
+.cart-drawer {
+    position: fixed; /* স্ক্রিনের একপাশে ফিক্সড থাকবে */
+    top: 0; /* একদম উপর থেকে শুরু */
+    right: -380px; /* ডিফল্টভাবে স্ক্রিনের বাইরে ডানদিকে লুকানো থাকবে */
+    width: 350px; /* কার্টের প্রস্থ */
+    max-width: 90%; /* ছোট মোবাইলের জন্য সর্বোচ্চ প্রস্থ */
+    height: 100vh; /* পুরো স্ক্রিনের উচ্চতা */
+    background-color: #ffffff; /* সাদা ব্যাকগ্রাউন্ড */
+    box-shadow: -4px 0 15px rgba(0,0,0,0.15); /* বামপাশে ছায়া */
+    z-index: 1000; /* সবার উপরে থাকবে */
+    display: flex; /* ফ্লেক্সবক্স লেআউট */
+    flex-direction: column; /* উপর-নিচে সাজানো */
+    transition: right 0.3s ease; /* স্লাইড করে আসার অ্যানিমেশন */
+}
+
+/* কার্ট ড্রয়ার খোলা থাকলে এই ক্লাসটি যোগ হবে */
+.cart-drawer.open {
+    right: 0; /* স্ক্রিনের ডান পাশে দৃশ্যমান হবে */
+}
+
+/* কার্ট হেডার */
+.cart-header {
+    padding: 18px 20px; /* ভেতরের ফাঁকা জায়গা */
+    background-color: #0f172a; /* গাঢ় নীল ব্যাকগ্রাউন্ড */
+    color: #ffffff; /* সাদা লেখা */
+    display: flex; /* পাশাপাশি সাজানো */
+    justify-content: space-between; /* দুই প্রান্তে রাখা */
+    align-items: center; /* মাঝ বরাবর রাখা */
+}
+
+/* কার্ট বন্ধ করার বাটন */
+.close-btn {
+    background: none; /* কোনো ব্যাকগ্রাউন্ড নেই */
+    border: none; /* কোনো বর্ডার নেই */
+    color: #ffffff; /* সাদা রঙ */
+    font-size: 28px; /* বড় ক্রস চিহ্ন */
+    cursor: pointer; /* মাউস পয়েন্টার */
+}
+
+/* কার্টের ভেতরের পণ্যগুলোর তালিকা */
+.cart-items {
+    flex: 1; /* বাকি পুরো খালি জায়গা নেবে */
+    padding: 20px; /* ভেতরের জায়গা */
+    overflow-y: auto; /* বেশি পণ্য হলে স্ক্রল করা যাবে */
+}
+
+/* কার্টের প্রতিটি একক পণ্য */
+.cart-item {
+    display: flex; /* পাশাপাশি সাজানো */
+    justify-content: space-between; /* দুই পাশে রাখা */
+    align-items: center; /* মাঝখানে রাখা */
+    border-bottom: 1px solid #e2e8f0; /* নিচে হালকা দাগ */
+    padding: 12px 0; /* উপরে-নিচে ১২px জায়গা */
+}
+
+/* কার্টের পরিমাণ বাড়ানো-কমানোর কন্ট্রোল */
+.qty-controls {
+    display: flex; /* পাশাপাশি সাজানো */
+    align-items: center; /* মাঝখানে রাখা */
+    gap: 8px; /* ফাঁকা জায়গা */
+}
+
+/* প্লাস-মাইনাস বাটন */
+.qty-btn {
+    width: 26px; /* প্রস্থ */
+    height: 26px; /* উচ্চতা */
+    border: 1px solid #cbd5e1; /* হালকা বর্ডার */
+    background: #f8fafc; /* হালকা ব্যাকগ্রাউন্ড */
+    cursor: pointer; /* মাউস পয়েন্টার */
+    border-radius: 4px; /* সামান্য গোল কোণা */
+    font-weight: bold; /* মোটা চিহ্ন */
+}
+
+/* কার্টের নিচের অংশ */
+.cart-footer {
+    padding: 20px; /* ভেতরের জায়গা */
+    border-top: 1px solid #e2e8f0; /* উপরে হালকা দাগ */
+    background-color: #f8fafc; /* হালকা ব্যাকগ্রাউন্ড */
+}
+
+/* মোট দামের লাইন */
+.total-row {
+    display: flex; /* পাশাপাশি রাখা */
+    justify-content: space-between; /* দুই পাশে রাখা */
+    font-size: 18px; /* বড় লেখা */
+    font-weight: 700; /* মোটা লেখা */
+    margin-bottom: 14px; /* নিচে ১৪px জায়গা */
+}
+
+/* অর্ডার কনফার্ম বাটন */
+.checkout-btn {
+    width: 100%; /* পুরো প্রস্থ জুড়ে থাকবে */
+    background-color: #0f766e; /* গাঢ় টিল ব্যাকগ্রাউন্ড */
+    color: #ffffff; /* সাদা লেখা */
+    border: none; /* বর্ডার নেই */
+    padding: 12px; /* ভেতরের জায়গা */
+    border-radius: 6px; /* গোল কোণা */
+    font-size: 16px; /* ফন্ট সাইজ */
+    font-weight: 600; /* মোটা লেখা */
+    cursor: pointer; /* মাউস পয়েন্টার */
+    font-family: inherit; /* বডির ফন্ট */
+}
+
+/* ঝাপসা ব্যাকগ্রাউন্ড ওভারলে */
+.overlay {
+    position: fixed; /* ফিক্সড পজিশন */
+    top: 0; /* উপর থেকে শুরু */
+    left: 0; /* বাম থেকে শুরু */
+    width: 100%; /* পুরো স্ক্রিন */
+    height: 100%; /* পুরো উচ্চতা */
+    background: rgba(0, 0, 0, 0.5); /* অর্ধ-স্বচ্ছ কালো রঙ */
+    z-index: 900; /* কার্টের নিচে কিন্তু পেজের উপরে */
+    display: none; /* ডিফল্টভাবে লুকানো থাকবে */
+}
+
+/* ওভারলে সক্রিয় হলে দেখা যাবে */
+.overlay.show {
+    display: block; /* দৃশ্যমান হবে */
+}
+
+/* বিস্তারিত মডাল ও চেকআউট মডালের আউটার লেয়ার */
+.product-modal,
+.checkout-modal {
+    position: fixed; /* স্ক্রিনের ওপর ফিক্সড */
+    inset: 0; /* চারপাশ জুড়ে */
+    display: none; /* ডিফল্টভাবে লুকানো */
+    align-items: center; /* উল্লম্বভাবে মাঝখানে */
+    justify-content: center; /* আনুভূমিকভাবে মাঝখানে */
+    padding: 20px; /* কিনারায় জায়গা */
+    z-index: 1100; /* ওভারলের ওপরে */
+}
+
+/* মডাল খোলা থাকলে দেখা যাবে */
+.product-modal.show,
+.checkout-modal.show {
+    display: flex; /* ফ্লেক্সবক্সে মাঝখানে দেখাবে */
+}
+
+/* মডালের ভেতরের কার্ড */
+.modal-content {
+    position: relative; /* ক্লোজ বাটনের জন্য */
+    background: #ffffff; /* সাদা ব্যাকগ্রাউন্ড */
+    width: 100%; /* রেসপন্সিভ প্রস্থ */
+    max-width: 720px; /* সর্বোচ্চ প্রস্থ */
+    border-radius: 12px; /* গোল কোণা */
+    padding: 24px; /* ভেতরের জায়গা */
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25); /* ছায়া */
+}
+
+/* চেকআউট ফর্ম কার্ডের প্রস্থ */
+.checkout-card {
+    max-width: 480px; /* ফর্মের জন্য কমপ্যাক্ট প্রস্থ */
+}
+
+/* মডাল বন্ধ করার বাটন */
+.modal-close {
+    position: absolute; /* ডান-উপরে বসানো */
+    top: 12px; /* ওপর থেকে */
+    right: 16px; /* ডান থেকে */
+    background: none; /* ব্যাকগ্রাউন্ড নেই */
+    border: none; /* বর্ডার নেই */
+    font-size: 28px; /* আকার */
+    cursor: pointer; /* পয়েন্টার */
+    color: #334155; /* রঙ */
+}
+
+/* মডালের ভেতরের ছবি ও তথ্যের গ্রিড */
+.modal-grid {
+    display: grid; /* ২ কলাম লেআউট */
+    grid-template-columns: 1fr 1.2fr; /* ছবি ও লেখার অনুপাত */
+    gap: 24px; /* মাঝের দূরত্ব */
+    align-items: center; /* মাঝখানে রাখা */
+}
+
+/* মডালের ছবির বক্স */
+.modal-img-box {
+    background: #f1f5f9; /* হালকা ব্যাকগ্রাউন্ড */
+    border-radius: 10px; /* গোল কোণা */
+    padding: 12px; /* প্যাডিং */
+    height: 260px; /* উচ্চতা */
+}
+
+/* মডালের ছবি */
+.modal-img-box img {
+    width: 100%; /* পুরো প্রস্থ */
+    height: 100%; /* পুরো উচ্চতা */
+    object-fit: contain; /* পুরো ছবি না কেটে দেখাবে */
+}
+
+/* মডালের ক্যাটাগরি ব্যাজ */
+.modal-category {
+    display: inline-block; /* ব্যাজ হিসেবে */
+    font-size: 12px; /* ছোট ফন্ট */
+    font-weight: 600; /* মোটা */
+    text-transform: uppercase; /* বড় হাতের অক্ষর */
+    color: #0f766e; /* টিল রঙ */
+    margin-bottom: 6px; /* নিচে জায়গা */
+}
+
+/* মডালের দাম */
+.modal-price {
+    font-size: 20px; /* বড় দাম */
+    font-weight: 700; /* মোটা */
+    color: #0f172a; /* গাঢ় রঙ */
+    margin: 10px 0; /* ওপর-নিচে জায়গা */
+}
+
+/* মডালের বিবরণ */
+.modal-desc {
+    color: #475569; /* বিবরণের রঙ */
+    margin-bottom: 18px; /* নিচে জায়গা */
+}
+
+/* চেকআউট মডালের শিরোনাম ও সামারি */
+.checkout-title {
+    font-size: 22px; /* শিরোনামের ফন্ট */
+    margin-bottom: 6px; /* নিচে জায়গা */
+    color: #0f172a; /* গাঢ় রঙ */
+}
+
+.checkout-summary {
+    font-size: 14px; /* ছোট বিবরণ */
+    color: #475569; /* ধূসর রঙ */
+    margin-bottom: 16px; /* নিচে জায়গা */
+}
+
+/* চেকআউট ফর্মের ফিল্ডগুলো */
+.checkout-form {
+    display: flex; /* কলাম লেআউট */
+    flex-direction: column; /* উপর থেকে নিচে */
+    gap: 14px; /* ফিল্ডের মাঝের ফাঁকা */
+}
+
+.form-group {
+    display: flex; /* লেবেল ও ইনপুট */
+    flex-direction: column; /* উপর থেকে নিচে */
+    gap: 6px; /* সামান্য দূরত্ব */
+}
+
+.form-group label {
+    font-size: 14px; /* লেবেল ফন্ট */
+    font-weight: 600; /* মোটা লেখা */
+    color: #1e293b; /* রঙ */
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%; /* পুরো প্রস্থ */
+    padding: 10px 12px; /* ভেতরের জায়গা */
+    border: 1px solid #cbd5e1; /* হালকা বর্ডার */
+    border-radius: 6px; /* গোল কোণা */
+    font-family: inherit; /* একই ফন্ট */
+    font-size: 14px; /* ফন্ট সাইজ */
+    outline: none; /* ডিফল্ট আউটলাইন বাদ */
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #0f766e; /* ফোকাসে টিল বর্ডার */
+}
+
+/* মোবাইলে মডাল ১ কলামে আসবে */
+@media (max-width: 640px) {
+    .card-actions,
+    .modal-actions {
+        flex-wrap: wrap;
+    }
+    .modal-grid {
+        grid-template-columns: 1fr; /* ১ কলাম */
+    }
+    .modal-img-box {
+        height: 200px; /* ছোট উচ্চতা */
+    }
+}
