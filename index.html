@@ -1,7 +1,7 @@
-<!---index.html-->
+<!---index.html--> <!-- ফাইলের পরিচিতি কমেন্ট -->
 <!DOCTYPE html> <!-- HTML5 ডকুমেন্ট ঘোষণা -->
 <html lang="en"> <!-- ডিফল্ট ভাষা ইংরেজি ('en') -->
-<head>
+<head> <!-- হেড সেকশন শুরু -->
     <meta charset="UTF-8"> <!-- বাংলা ও ইংরেজি ইউনিকোড সাপোর্ট -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- রেসপন্সিভ মোবাইল ভিউ -->
     <title>Business Market</title> <!-- ব্রাউজার ট্যাবের শিরোনাম -->
@@ -11,8 +11,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"> <!-- ফুটারের আইকনের জন্য Font Awesome -->
     <link rel="stylesheet" href="style.css"> <!-- আলাদা CSS ফাইল যুক্ত -->
     <link rel="icon" type="image/png" sizes="48x48" href="favicon.png">  <!--লোগো ফাইল যুক্ত করা -->
-</head>
-<body>
+</head> <!-- হেড সেকশন শেষ -->
+<body> <!-- বডি সেকশন শুরু -->
     <header class="navbar"> <!-- স্টিকি নেভিগেশন বার শুরু -->
         <div class="logo" id="logoText">Talukder <span>Business Point</span></div> <!-- লোগো টেক্সট -->
         <div class="nav-controls"> <!-- সার্চ, ভাষা সুইচার ও কার্ট বাটন -->
@@ -20,21 +20,19 @@
             <div class="lang-switch"> <!-- পাশাপাশি English / বাংলা বাটন -->
                 <button type="button" class="lang-btn active" id="btnEn">English</button> <!-- ইংরেজি বাটন -->
                 <button type="button" class="lang-btn" id="btnBn">বাংলা</button> <!-- বাংলা বাটন -->
-            </div>
+            </div> <!-- ভাষা সুইচার শেষ -->
             <button type="button" class="cart-btn" id="cartToggle"> <!-- কার্ট ড্রয়ার খোলার বাটন -->
                 <span id="cartLabel">Cart</span> (<span id="cartCount">0</span>) <!-- কার্ট লেবেল ও সংখ্যা -->
-            </button>
-        </div>
-
+            </button> <!-- কার্ট বাটন শেষ -->
+        </div> <!-- nav-controls শেষ -->
     </header> <!-- নেভিগেশন বার শেষ -->
 
-    <!-- Current Date / Time হেডারের নিচে (পেজ নড়াচড়া ছাড়া) -->
-    <div style="text-align:center; padding:8px 10px; min-height:36px; line-height:20px; background:#0f172a; border-top:1px solid #1e293b; border-bottom:1px solid #0f766e; overflow:hidden; contain:layout;">
-        <span id="currentDateTime" style="display:inline-block; font-size:14px; font-weight:bold; color:#FFD700; font-variant-numeric:tabular-nums; white-space:nowrap;"></span>
-    </div>
+    <div class="datetime-bar"> <!-- লাইভ তারিখ ও সময়ের বার -->
+        <span id="currentDateTime" class="datetime-text"></span> <!-- লাইভ তারিখ ও সময় এখানে বসবে -->
+    </div> <!-- datetime-bar শেষ -->
 
-        <section class="hero" id="homeSection"> <!-- হিরো ব্যানার সেকশন শুরু -->
-        <h1 id="heroTitle">All Products at Your Fingertips</h1> <!--Best Products for Your Business প্রধান শিরোনাম -->
+    <section class="hero" id="homeSection"> <!-- হিরো ব্যানার সেকশন শুরু -->
+        <h1 id="heroTitle">All Products at Your Fingertips</h1> <!-- প্রধান শিরোনাম -->
         <p id="heroSubtitle">Quality electronics, office supplies, and more at wholesale prices.</p> <!-- সংক্ষিপ্ত বিবরণ -->
     </section> <!-- হিরো সেকশন শেষ -->
 
@@ -43,11 +41,11 @@
         <button type="button" class="cat-btn" data-cat="electronics" id="catElectronics">Electronics</button> <!-- ইলেকট্রনিক্স -->
         <button type="button" class="cat-btn" data-cat="office" id="catOffice">Office Supplies</button> <!-- অফিস সামগ্রী -->
         <button type="button" class="cat-btn" data-cat="fashion" id="catFashion">Fashion</button> <!-- ফ্যাশন -->
-    </div>
+    </div> <!-- ক্যাটাগরি বাটন শেষ -->
 
     <main class="container" id="productsSection"> <!-- মূল পণ্য গ্রিড কন্টেইনার -->
         <div class="product-grid" id="productGrid"></div> <!-- JS থেকে কার্ড বসবে -->
-    </main>
+    </main> <!-- মূল কন্টেইনার শেষ -->
 
     <footer class="site-footer" id="aboutSection"> <!-- ৪-কলামের ডার্ক ফুটার শুরু -->
         <div class="footer-container"> <!-- ফুটার গ্রিড -->
@@ -55,9 +53,9 @@
                 <div class="footer-logo"> <!-- লোগো লাইন -->
                     <span class="store-icon"><i class="fa-solid fa-store"></i></span> <!-- স্টোর আইকন -->
                     <span class="brand-text" id="footerBrandName">Business <span>Market</span></span> <!-- ব্র্যান্ড নাম -->
-                </div>
+                </div> <!-- ফুটার লোগো শেষ -->
                 <p id="footerDesc">A business products marketplace.</p> <!-- ফুটার বিবরণ -->
-            </div>
+            </div> <!-- ১ম কলাম শেষ -->
 
             <div class="footer-col"> <!-- ২য় কলাম: প্রয়োজনীয় লিংক -->
                 <h3 id="footerLinksTitle">Useful Links</h3> <!-- কলাম শিরোনাম -->
@@ -65,8 +63,8 @@
                     <li><a href="#homeSection" id="linkHome">Home</a></li> <!-- হোম -->
                     <li><a href="#productsSection" id="linkAllProducts">All Products</a></li> <!-- সব পণ্য -->
                     <li><a href="#aboutSection" id="linkAbout">About</a></li> <!-- পরিচিতি -->
-                </ul>
-            </div>
+                </ul> <!-- লিংক তালিকা শেষ -->
+            </div> <!-- ২য় কলাম শেষ -->
 
             <div class="footer-col"> <!-- ৩য় কলাম: ক্যাটাগরি -->
                 <h3 id="footerCatTitle">Categories</h3> <!-- কলাম শিরোনাম -->
@@ -74,8 +72,8 @@
                     <li><a href="#productsSection" class="footer-cat-link" data-cat="electronics" id="fCatElectronics">Electronics</a></li> <!-- ইলেকট্রনিক্স -->
                     <li><a href="#productsSection" class="footer-cat-link" data-cat="office" id="fCatOffice">Office Supplies</a></li> <!-- অফিস সামগ্রী -->
                     <li><a href="#productsSection" class="footer-cat-link" data-cat="fashion" id="fCatFashion">Fashion</a></li> <!-- ফ্যাশন -->
-                </ul>
-            </div>
+                </ul> <!-- ক্যাটাগরি লিংক শেষ -->
+            </div> <!-- ৩য় কলাম শেষ -->
 
             <div class="footer-col"> <!-- ৪র্থ কলাম: যোগাযোগ -->
                 <h3 id="footerContactTitle">Contact Us</h3> <!-- কলাম শিরোনাম -->
@@ -83,9 +81,9 @@
                     <li><i class="fa-solid fa-location-dot"></i> <span id="contactLocation">Dhaka, Bangladesh</span></li> <!-- ঠিকানা -->
                     <li><i class="fa-solid fa-phone"></i> <span>+880 1700-000000</span></li> <!-- ফোন -->
                     <li><i class="fa-solid fa-envelope"></i> <span>support@talukderbusinesspoint.com</span></li> <!-- ইমেইল -->
-                </ul>
-            </div>
-        </div>
+                </ul> <!-- যোগাযোগ তালিকা শেষ -->
+            </div> <!-- ৪র্থ কলাম শেষ -->
+        </div> <!-- ফুটার গ্রিড শেষ -->
         <div class="footer-bottom" id="footerCopyright">© Talukder Business Point. All rights reserved.</div> <!-- কপিরাইট -->
     </footer> <!-- ফুটার শেষ -->
 
@@ -95,66 +93,222 @@
         <div class="cart-header"> <!-- কার্ট হেডার -->
             <h2 id="cartDrawerTitle">Your Cart</h2> <!-- কার্ট শিরোনাম -->
             <button type="button" class="close-btn" id="closeCart" aria-label="Close Cart">&times;</button> <!-- বন্ধ বাটন -->
-        </div>
+        </div> <!-- কার্ট হেডার শেষ -->
         <div class="cart-items" id="cartItems"></div> <!-- কার্টের পণ্য তালিকা -->
         <div class="cart-footer"> <!-- কার্ট ফুটার -->
             <div class="total-row"> <!-- মোট দামের সারি -->
                 <span id="totalLabel">Total:</span> <!-- মোট লেবেল -->
-                <span id="cartTotal">BDT 0</span> <!-- মোট দাম (টাকায়) -->
-            </div>
+                <span id="cartTotal">BDT 0</span> <!-- মোট দাম -->
+            </div> <!-- মোট দামের সারি শেষ -->
             <button type="button" class="checkout-btn" id="checkoutBtn">Confirm Order</button> <!-- অর্ডার কনফার্ম বাটন -->
-        </div>
+        </div> <!-- কার্ট ফুটার শেষ -->
     </aside> <!-- কার্ট ড্রয়ার শেষ -->
 
     <div class="product-modal" id="productModal" aria-hidden="true"> <!-- পণ্যের বিস্তারিত মডাল শুরু -->
         <div class="modal-content"> <!-- মডালের মূল কার্ড -->
-            <button type="button" class="modal-close" id="closeModal" aria-label="Close">&times;</button> <!-- মডাল বন্ধ করার বাটন -->
+            <button type="button" class="modal-close" id="closeModal" aria-label="Close">&times;</button> <!-- মডাল বন্ধ বাটন -->
             <div class="modal-grid"> <!-- ছবি ও তথ্যের ২-কলাম গ্রিড -->
                 <div class="modal-img-box"> <!-- বড় ছবির কন্টেইনার -->
                     <img id="modalImg" src="" alt=""> <!-- নির্বাচিত পণ্যের ছবি -->
-                </div>
+                </div> <!-- ছবির কন্টেইনার শেষ -->
                 <div class="modal-info"> <!-- বিস্তারিত তথ্যের অংশ -->
-                    <span class="modal-category" id="modalCategory"></span> <!-- ক্যাটাগরি ব্যাজ -->
+                    <span class="modal-category" id="modalCategory"></span> <!-- ক্যাটাগরি ও ইউনিক কোড ব্যাজ -->
                     <h2 id="modalTitle"></h2> <!-- পণ্যের নাম -->
                     <p class="modal-price" id="modalPrice"></p> <!-- পণ্যের দাম -->
                     <p class="modal-desc" id="modalDesc"></p> <!-- পণ্যের বিবরণ -->
                     <div class="modal-actions"> <!-- Buy Now ও Add to Cart বাটন -->
                         <button type="button" class="buy-now-btn" id="modalBuyNowBtn"></button> <!-- সরাসরি কেনার বাটন -->
-                        <button type="button" class="add-btn" id="modalAddBtn"></button> <!-- মডাল থেকে কার্টে যোগ বাটন -->
-                    </div>
-                </div>
-            </div>
-        </div>
+                        <button type="button" class="add-btn" id="modalAddBtn"></button> <!-- কার্টে যোগ বাটন -->
+                    </div> <!-- বাটন গ্রুপ শেষ -->
+                </div> <!-- বিস্তারিত তথ্য শেষ -->
+            </div> <!-- মডাল গ্রিড শেষ -->
+        </div> <!-- মডাল কার্ড শেষ -->
     </div> <!-- পণ্যের বিস্তারিত মডাল শেষ -->
 
-    <div class="checkout-modal" id="checkoutModal" aria-hidden="true"> <!-- কাস্টমার তথ্য ও WhatsApp চেকআউট মডাল -->
-        <div class="modal-content checkout-card"> <!-- চেকআউট ফর্ম কার্ড -->
-            <button type="button" class="modal-close" id="closeCheckoutModal" aria-label="Close">&times;</button> <!-- বন্ধ করার বাটন -->
+    <div class="checkout-modal" id="checkoutModal" aria-hidden="true"> <!-- কাস্টমার তথ্য ও চেকআউট মডাল -->
+        <div class="modal-content checkout-card"> <!-- কমপ্যাক্ট চেকআউট ফর্ম কার্ড -->
+            <button type="button" class="modal-close" id="closeCheckoutModal" aria-label="Close">&times;</button> <!-- বন্ধ বাটন -->
             <h2 id="checkoutModalTitle" class="checkout-title">Delivery Details</h2> <!-- মডাল শিরোনাম -->
-            <p id="checkoutSummaryText" class="checkout-summary"></p> <!-- সংক্ষিপ্ত অর্ডার সামারি -->
+            <p id="checkoutSummaryText" class="checkout-summary"></p> <!-- কোডসহ সংক্ষিপ্ত অর্ডার সামারি -->
 
             <form id="checkoutForm" class="checkout-form"> <!-- কাস্টমার তথ্য ফর্ম -->
                 <div class="form-group"> <!-- নাম -->
-                    <label for="customerName" id="labelCustomerName">Full Name</label>
-                    <input type="text" id="customerName" required placeholder="e.g. Rahim Uddin">
-                </div>
+                    <label for="customerName" id="labelCustomerName">Name</label> <!-- নাম লেবেল -->
+                    <input type="text" id="customerName" required placeholder="Rahim Uddin"> <!-- নাম ইনপুট -->
+                </div> <!-- নাম গ্রুপ শেষ -->
 
-                <div class="form-group"> <!-- ফোন নম্বর -->
-                    <label for="customerPhone" id="labelCustomerPhone">Phone Number</label>
-                    <input type="tel" id="customerPhone" required placeholder="e.g. 017XXXXXXXX">
-                </div>
+                <div class="form-row-2"> <!-- ফোন ও ইমেইলের ২-কলাম সারি -->
+                    <div class="form-group"> <!-- ফোন নম্বর -->
+                        <label for="customerPhone" id="labelCustomerPhone">Phone Number</label> <!-- ফোন লেবেল -->
+                        <input type="tel" id="customerPhone" required placeholder="017XXXXXXXX"> <!-- ফোন ইনপুট -->
+                    </div> <!-- ফোন গ্রুপ শেষ -->
+                    <div class="form-group"> <!-- ইমেইল -->
+                        <label for="customerEmail" id="labelCustomerEmail">Email</label> <!-- ইমেইল লেবেল -->
+                        <input type="email" id="customerEmail" required placeholder="customer@example.com"> <!-- ইমেইল ইনপুট -->
+                    </div> <!-- ইমেইল গ্রুপ শেষ -->
+                </div> <!-- form-row-2 শেষ -->
 
-                <div class="form-group"> <!-- ঠিকানা -->
-                    <label for="customerAddress" id="labelCustomerAddress">Delivery Address</label>
-                    <textarea id="customerAddress" rows="3" required placeholder="House, Road, Area, City"></textarea>
-                </div>
+                <div class="form-row-2"> <!-- কান্ট্রি ও জেলার ২-কলাম সারি -->
+                    <div class="form-group"> <!-- কান্ট্রি ড্রপ-ডাউন -->
+                        <label for="customerCountry" id="labelCustomerCountry">Country</label> <!-- কান্ট্রি লেবেল -->
+                        <select id="customerCountry" required></select> <!-- দেশ লিস্ট -->
+                    </div> <!-- কান্ট্রি গ্রুপ শেষ -->
+                    <div class="form-group"> <!-- জেলা ড্রপ-ডাউন -->
+                        <label for="customerDistrict" id="labelCustomerDistrict">District</label> <!-- জেলা লেবেল -->
+                        <select id="customerDistrict" required></select> <!-- জেলা লিস্ট -->
+                    </div> <!-- জেলা গ্রুপ শেষ -->
+                </div> <!-- form-row-2 শেষ -->
 
-                <button type="submit" class="checkout-btn" id="submitOrderBtn">Send Order to WhatsApp</button> <!-- WhatsApp-এ পাঠানোর বাটন -->
-            </form>
-        </div>
+                <div class="form-row-2"> <!-- উপজেলা ও ইউনিয়নের ২-কলাম সারি -->
+                    <div class="form-group"> <!-- উপজেলা ড্রপ-ডাউন -->
+                        <label for="customerUpazila" id="labelCustomerUpazila">Upazila / Thana</label> <!-- উপজেলা লেবেল -->
+                        <select id="customerUpazila" required></select> <!-- উপজেলা লিস্ট -->
+                    </div> <!-- উপজেলা গ্রুপ শেষ -->
+                    <div class="form-group"> <!-- ইউনিয়ন ড্রপ-ডাউন -->
+                        <label for="customerUnion" id="labelCustomerUnion">Union / Area</label> <!-- ইউনিয়ন লেবেল -->
+                        <select id="customerUnion"></select> <!-- ইউনিয়ন লিস্ট -->
+                    </div> <!-- ইউনিয়ন গ্রুপ শেষ -->
+                </div> <!-- form-row-2 শেষ -->
+
+                <div class="form-row-2"> <!-- ঠিকানা ও নোট পাশাপাশি কম জায়গায় -->
+                    <div class="form-group"> <!-- ডেলিভারি অ্যাড্রেস -->
+                        <label for="customerAddress" id="labelCustomerAddress">Delivery Address</label> <!-- ঠিকানা লেবেল -->
+                        <textarea id="customerAddress" rows="2" required placeholder="House, Road, Area, City"></textarea> <!-- ঠিকানা ইনপুট -->
+                    </div> <!-- ঠিকানা গ্রুপ শেষ -->
+                    <div class="form-group"> <!-- অর্ডার নোট -->
+                        <label for="customerOrderNotes" id="labelOrderNotes">Order notes (optional)</label> <!-- নোট লেবেল -->
+                        <textarea id="customerOrderNotes" rows="2" placeholder="Special delivery instructions"></textarea> <!-- নোট ইনপুট -->
+                    </div> <!-- নোট গ্রুপ শেষ -->
+                </div> <!-- form-row-2 শেষ -->
+
+                <div class="form-group"> <!-- হোম ডেলিভারীর একমাত্র অপশন -->
+                    <label id="labelDeliveryMethod">Delivery Method</label> <!-- লেবেল -->
+                    <label class="delivery-option active" data-delivery="home_delivery"> <!-- একক হোম ডেলিভারী কার্ড -->
+                        <input type="radio" name="deliveryMethod" value="home_delivery" checked> <!-- ডিফল্ট সিলেক্টেড -->
+                        <span class="delivery-option-text"> <!-- নাম ও বিবরণ -->
+                            <strong id="delLabelHome">Home Delivery</strong> <!-- ডেলিভারী নাম -->
+                            <small id="delDescHome">Doorstep delivery</small> <!-- সংক্ষিপ্ত বিবরণ -->
+                        </span> <!-- টেক্সট শেষ -->
+                        <span class="delivery-fee-badge" id="delFeeHome">100৳</span> <!-- চার্জ ব্যাজ -->
+                    </label> <!-- একক হোম ডেলিভারী শেষ -->
+                </div> <!-- ডেলিভারি সেকশন শেষ -->
+
+                <div class="order-price-breakdown" id="orderPriceBreakdown"> <!-- কমপ্যাক্ট হিসাব বক্স -->
+                    <div class="breakdown-row"> <!-- পণ্যের দাম -->
+                        <span id="labelSubtotal">Subtotal</span> <!-- সাবটোটাল লেবেল -->
+                        <strong id="summarySubtotal">0৳</strong> <!-- সাবটোটাল মান -->
+                    </div> <!-- সারি শেষ -->
+                    <div class="breakdown-row"> <!-- ডেলিভারি চার্জ -->
+                        <span id="labelDeliveryCharge">Home Delivery</span> <!-- ডেলিভারি লেবেল -->
+                        <strong id="summaryDeliveryFee">100৳</strong> <!-- ডেলিভারি চার্জ -->
+                    </div> <!-- সারি শেষ -->
+                    <div class="breakdown-row grand-total"> <!-- সর্বমোট -->
+                        <span id="labelGrandTotal">Total Payable</span> <!-- সর্বমোট লেবেল -->
+                        <strong id="summaryGrandTotal">0৳</strong> <!-- সর্বমোট মান -->
+                    </div> <!-- সারি শেষ -->
+                </div> <!-- হিসাব বক্স শেষ -->
+
+                <div class="form-group"> <!-- সবকিছুর নিচে পেমেন্ট মেথড সেকশন -->
+                    <label id="labelPaymentMethod">Payment Method</label> <!-- পেমেন্ট লেবেল -->
+                    <div class="payment-accordion" id="paymentAccordion"> <!-- ২x২ গ্রিড + নিচে সক্রিয় বক্স -->
+
+                        <div class="payment-item active" data-method="cod"> <!-- ডিফল্ট: ক্যাশ অন ডেলিভারী -->
+                            <label class="payment-radio-row"> <!-- রেডিও সারি -->
+                                <input type="radio" name="paymentMethod" value="cod" checked> <!-- ডিফল্ট -->
+                                <span class="payment-name" id="payLabelCod">ক্যাশ অন ডেলিভারী</span> <!-- নাম -->
+                                <img class="payment-logo-img" id="logoImgCod" src="" alt="Cash on Delivery Logo"> <!-- লোগো লিংক -->
+                            </label> <!-- সারি শেষ -->
+                            <div class="payment-panel" id="panel-cod"> <!-- COD বক্স -->
+                                <p class="payment-instruction" data-role="instruction"></p> <!-- নির্দেশনা -->
+                            </div> <!-- COD বক্স শেষ -->
+                        </div> <!-- COD শেষ -->
+
+                        <div class="payment-item" data-method="nagad"> <!-- নগদ -->
+                            <label class="payment-radio-row"> <!-- রেডিও সারি -->
+                                <input type="radio" name="paymentMethod" value="nagad"> <!-- রেডিও -->
+                                <span class="payment-name" id="payLabelNagad">নগদ (Nagad)</span> <!-- নাম -->
+                                <img class="payment-logo-img" id="logoImgNagad" src="" alt="Nagad Logo"> <!-- লোগো লিংক -->
+                            </label> <!-- সারি শেষ -->
+                            <div class="payment-panel" id="panel-nagad"> <!-- নগদ বক্স -->
+                                <p class="payment-instruction" data-role="instruction"></p> <!-- নির্দেশনা -->
+                                <div class="payment-merchant-line"> <!-- একক মোবাইল নম্বর -->
+                                    <span data-role="merchantLabel"></span>: <strong data-role="merchantNumber"></strong> <!-- নম্বর -->
+                                </div> <!-- নম্বর শেষ -->
+                                <div class="payment-inline-fields"> <!-- ২ কলামে নম্বর ও TrxID -->
+                                    <div class="payment-field"> <!-- প্রেরকের নম্বর -->
+                                        <label data-role="senderLabel"></label> <!-- প্রেরক লেবেল -->
+                                        <input type="tel" class="payment-sender-input" data-method="nagad" placeholder="017XXXXXXXX"> <!-- প্রেরক ইনপুট -->
+                                    </div> <!-- প্রেরক শেষ -->
+                                    <div class="payment-field"> <!-- TrxID -->
+                                        <label data-role="trxLabel"></label> <!-- TrxID লেবেল -->
+                                        <input type="text" class="payment-trx-input" data-method="nagad" placeholder="8N7A6D5EE7M"> <!-- TrxID ইনপুট -->
+                                    </div> <!-- TrxID শেষ -->
+                                </div> <!-- inline শেষ -->
+                            </div> <!-- নগদ বক্স শেষ -->
+                        </div> <!-- নগদ শেষ -->
+
+                        <div class="payment-item" data-method="rocket"> <!-- রকেট -->
+                            <label class="payment-radio-row"> <!-- রেডিও সারি -->
+                                <input type="radio" name="paymentMethod" value="rocket"> <!-- রেডিও -->
+                                <span class="payment-name" id="payLabelRocket">রকেট (Rocket)</span> <!-- নাম -->
+                                <img class="payment-logo-img" id="logoImgRocket" src="" alt="Rocket Logo"> <!-- লোগো লিংক -->
+                            </label> <!-- সারি শেষ -->
+                            <div class="payment-panel" id="panel-rocket"> <!-- রকেট বক্স -->
+                                <p class="payment-instruction" data-role="instruction"></p> <!-- নির্দেশনা -->
+                                <div class="payment-merchant-line"> <!-- একক মোবাইল নম্বর -->
+                                    <span data-role="merchantLabel"></span>: <strong data-role="merchantNumber"></strong> <!-- নম্বর -->
+                                </div> <!-- নম্বর শেষ -->
+                                <div class="payment-inline-fields"> <!-- ২ কলামে নম্বর ও TrxID -->
+                                    <div class="payment-field"> <!-- প্রেরকের নম্বর -->
+                                        <label data-role="senderLabel"></label> <!-- প্রেরক লেবেল -->
+                                        <input type="tel" class="payment-sender-input" data-method="rocket" placeholder="017XXXXXXXX"> <!-- প্রেরক ইনপুট -->
+                                    </div> <!-- প্রেরক শেষ -->
+                                    <div class="payment-field"> <!-- TrxID -->
+                                        <label data-role="trxLabel"></label> <!-- TrxID লেবেল -->
+                                        <input type="text" class="payment-trx-input" data-method="rocket" placeholder="8N7A6D5EE7M"> <!-- TrxID ইনপুট -->
+                                    </div> <!-- TrxID শেষ -->
+                                </div> <!-- inline শেষ -->
+                            </div> <!-- রকেট বক্স শেষ -->
+                        </div> <!-- রকেট শেষ -->
+
+                        <div class="payment-item" data-method="bkash"> <!-- বিকাশ -->
+                            <label class="payment-radio-row"> <!-- রেডিও সারি -->
+                                <input type="radio" name="paymentMethod" value="bkash"> <!-- রেডিও -->
+                                <span class="payment-name" id="payLabelBkash">বিকাশ (bKash)</span> <!-- নাম -->
+                                <img class="payment-logo-img" id="logoImgBkash" src="" alt="bKash Logo"> <!-- লোগো লিংক -->
+                            </label> <!-- সারি শেষ -->
+                            <div class="payment-panel" id="panel-bkash"> <!-- বিকাশ বক্স -->
+                                <p class="payment-instruction" data-role="instruction"></p> <!-- নির্দেশনা -->
+                                <div class="payment-merchant-line"> <!-- একক মোবাইল নম্বর -->
+                                    <span data-role="merchantLabel"></span>: <strong data-role="merchantNumber"></strong> <!-- নম্বর -->
+                                </div> <!-- নম্বর শেষ -->
+                                <div class="payment-inline-fields"> <!-- ২ কলামে নম্বর ও TrxID -->
+                                    <div class="payment-field"> <!-- প্রেরকের নম্বর -->
+                                        <label data-role="senderLabel"></label> <!-- প্রেরক লেবেল -->
+                                        <input type="tel" class="payment-sender-input" data-method="bkash" placeholder="017XXXXXXXX"> <!-- প্রেরক ইনপুট -->
+                                    </div> <!-- প্রেরক শেষ -->
+                                    <div class="payment-field"> <!-- TrxID -->
+                                        <label data-role="trxLabel"></label> <!-- TrxID লেবেল -->
+                                        <input type="text" class="payment-trx-input" data-method="bkash" placeholder="8N7A6D5EE7M"> <!-- TrxID ইনপুট -->
+                                    </div> <!-- TrxID শেষ -->
+                                </div> <!-- inline শেষ -->
+                            </div> <!-- বিকাশ বক্স শেষ -->
+                        </div> <!-- বিকাশ শেষ -->
+
+                    </div> <!-- payment-accordion শেষ -->
+                </div> <!-- পেমেন্ট সেকশন শেষ -->
+
+                <label class="terms-row"> <!-- শর্তাবলি সম্মতি -->
+                    <input type="checkbox" id="agreeTerms" required> <!-- বাধ্যতামূলক চেকবক্স -->
+                    <span id="labelAgreeTerms">I have read and agree to the website terms and conditions</span> <!-- শর্তাবলি টেক্সট -->
+                </label> <!-- শর্তাবলি শেষ -->
+
+                <button type="submit" class="checkout-btn" id="submitOrderBtn">Send Order</button> <!-- অর্ডার পাঠানোর বাটন -->
+            </form> <!-- ফর্ম শেষ -->
+        </div> <!-- চেকআউট কার্ড শেষ -->
     </div> <!-- চেকআউট মডাল শেষ -->
 
-    <script src="script.js"></script> <!-- আলাদা JS ফাইল যুক্ত -->
-    <script src="date_time.js" defer></script>
-</body>
-</html>
+    <script src="script.js" defer></script> <!-- প্রধান JS ফাইল -->
+    <script src="date_time.js" defer></script> <!-- তারিখ ও সময়ের উইজেট -->
+</body> <!-- বডি শেষ -->
+</html> <!-- HTML শেষ -->
